@@ -1,5 +1,5 @@
 {
-  "name": "chrome-debug-mcp",
+  "name": "@iflow-mcp/chrome-debug-mcp",
   "version": "1.0.0",
   "description": "MCP Server for Chrome browser automation via debugging protocol with session persistence",
   "main": "build/index.js",
